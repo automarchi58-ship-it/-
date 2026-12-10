@@ -1,0 +1,31 @@
+# OS・エディタ
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# 秘密情報(.env.example だけはコミットする)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials*.json
+secrets/
+
+# 依存関係・ビルド成果物
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+dist/
+build/
+
+# ログ・一時ファイル
+*.log
+tmp/
+
+# ローカル専用(リポジトリに入れないもの)
+ローカル専用/
+private/
